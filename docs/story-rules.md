@@ -1,7 +1,7 @@
 # スライド作成フレームワーク（ストーリー構築ルール）
 
 > このファイルは「何を書くか（ストーリー）」のルール。
-> 「どう見せるか（デザイン）」は `slide_template.html` 側に分離してある。
+> 「どう見せるか（デザイン）」は `index.html` から読み込む `css/`・`js/components.js`・`js/render.js` 側に分離してある（図表の書式は `docs/component-guide.md`）。
 > 使い方：STEP 0 の入力欄を埋めて、このファイルごと Claude に渡す。
 
 ---

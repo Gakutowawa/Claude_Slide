@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スライド</title>
+
+<!-- フォント（ここだけネット接続が必要。オフラインでもOS標準の日本語フォントで表示される） -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+
+<!-- デザイン（番号順に読み込む） -->
+<link rel="stylesheet" href="css/01-tokens.css">
+<link rel="stylesheet" href="css/02-frame.css">
+<link rel="stylesheet" href="css/03-blocks.css">
+<link rel="stylesheet" href="css/04-charts.css">
+<link rel="stylesheet" href="css/05-print.css">
+</head>
+<body>
+
+<main id="deck"></main>
+
+<!-- 案件の基本情報（最初に読み込む） -->
+<script src="data/config.js"></script>
+
+<!-- スライド本体：ここの読み込み順＝スライドの順番 -->
+<script src="data/00-front.js"></script>
+<script src="data/01-sora.js"></script>
+<script src="data/02-ame.js"></script>
+<script src="data/03-kasa.js"></script>
+<script src="data/04-close.js"></script>
+
+<!-- 部品 → 組み立て（この2つは最後に読み込む） -->
+<script src="js/components.js"></script>
+<script src="js/render.js"></script>
+
+</body>
+</html>
